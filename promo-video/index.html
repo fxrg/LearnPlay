@@ -1,0 +1,117 @@
+<!doctype html>
+<html
+  lang="en"
+  data-composition-variables='[
+    {"id":"brandName","type":"string","label":"Brand Name","default":"LearnPlay"},
+    {"id":"primaryColor","type":"color","label":"Primary Color","default":"#4B3FD1"},
+    {"id":"highlightColor","type":"color","label":"Highlight Color","default":"#FFD84D"},
+    {"id":"successColor","type":"color","label":"Success Color","default":"#0E7C66"},
+    {"id":"dangerColor","type":"color","label":"Danger Color","default":"#C4363B"},
+    {"id":"flameColor","type":"color","label":"Flame Color","default":"#FF8A4C"},
+    {"id":"bgDark","type":"color","label":"Dark Canvas","default":"#14122A"}
+  ]'
+>
+  <head>
+    <meta charset="UTF-8" />
+    <title>LearnPlay — 30s Launch Promo</title>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js"></script>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@600;700;800&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap');
+      * {
+        box-sizing: border-box;
+        margin: 0;
+        padding: 0;
+      }
+      html,
+      body {
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: #0F0D1A;
+        font-family: 'Plus Jakarta Sans', 'Cairo', sans-serif;
+      }
+      #root {
+        position: relative;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="30"
+      data-width="1920"
+      data-height="1080"
+      data-fps="60"
+    >
+      <div
+        id="scene-1-hook"
+        data-composition-id="scene-1-hook"
+        data-composition-src="compositions/scene-1-hook.html"
+        data-start="0"
+        data-duration="4.5"
+        data-track-index="1"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+      ></div>
+
+      <div
+        id="scene-2-pipeline"
+        data-composition-id="scene-2-pipeline"
+        data-composition-src="compositions/scene-2-pipeline.html"
+        data-start="4.5"
+        data-duration="5.5"
+        data-track-index="1"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+      ></div>
+
+      <div
+        id="scene-3-map"
+        data-composition-id="scene-3-map"
+        data-composition-src="compositions/scene-3-map.html"
+        data-start="10.0"
+        data-duration="6.5"
+        data-track-index="1"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+      ></div>
+
+      <div
+        id="scene-4-arena"
+        data-composition-id="scene-4-arena"
+        data-composition-src="compositions/scene-4-arena.html"
+        data-start="16.5"
+        data-duration="7.5"
+        data-track-index="1"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+      ></div>
+
+      <div
+        id="scene-5-finale"
+        data-composition-id="scene-5-finale"
+        data-composition-src="compositions/scene-5-finale.html"
+        data-start="24.0"
+        data-duration="6.0"
+        data-track-index="1"
+        data-track-kind="graphics"
+        data-width="1920"
+        data-height="1080"
+      ></div>
+    </div>
+
+    <script>
+      window.__timelines = window.__timelines || {};
+      window.__timelines['main'] = gsap.timeline({ paused: true });
+    </script>
+  </body>
+</html>

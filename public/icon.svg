@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#4B3FD1"/>
+  <!-- Stacked slide back -->
+  <rect x="116" y="136" width="296" height="252" rx="28" fill="#32289A"/>
+  <!-- Main slide page -->
+  <rect x="96" y="116" width="296" height="252" rx="28" fill="#FBFBFE"/>
+  <!-- Highlighter stripe -->
+  <rect x="136" y="172" width="164" height="32" rx="8" fill="#FFD84D"/>
+  <!-- Ink text lines -->
+  <rect x="136" y="180" width="140" height="14" rx="7" fill="#1D1A39"/>
+  <rect x="136" y="228" width="212" height="14" rx="7" fill="#5E5A7A" opacity="0.55"/>
+  <rect x="136" y="260" width="176" height="14" rx="7" fill="#5E5A7A" opacity="0.55"/>
+  <rect x="136" y="292" width="124" height="14" rx="7" fill="#5E5A7A" opacity="0.4"/>
+  <!-- Bookmark ribbon mascot peek -->
+  <path d="M324 116H368V218L346 200L324 218V116Z" fill="#FF8A4C"/>
+  <circle cx="339" cy="156" r="4" fill="#1D1A39"/>
+  <circle cx="353" cy="156" r="4" fill="#1D1A39"/>
+  <path d="M341 168C344 172 348 172 351 168" stroke="#1D1A39" stroke-width="3.5" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,157 @@
+<template>
+  <style>
+    #root {
+      position: absolute;
+      inset: 0;
+      background: #0F0D1A;
+      overflow: hidden;
+      font-family: 'Plus Jakarta Sans', 'Cairo', sans-serif;
+      perspective: 1200px;
+    }
+    .glow {
+      position: absolute;
+      width: 1100px;
+      height: 1100px;
+      left: 410px;
+      top: -60px;
+      border-radius: 9999px;
+      background: radial-gradient(circle, rgba(75, 63, 209, 0.34) 0%, rgba(15, 13, 26, 0) 70%);
+    }
+    .grid-bg {
+      position: absolute;
+      inset: 0;
+      background-image:
+        linear-gradient(to right, rgba(220, 218, 235, 0.05) 1px, transparent 1px),
+        linear-gradient(to bottom, rgba(220, 218, 235, 0.05) 1px, transparent 1px);
+      background-size: 64px 64px;
+    }
+    .slide-card {
+      position: absolute;
+      width: 380px;
+      height: 240px;
+      border-radius: 16px;
+      background: #FBFBFE;
+      border: 3px solid #DCDAEB;
+      box-shadow: 6px 8px 0 #32289A;
+      padding: 24px;
+      color: #1D1A39;
+    }
+    .slide-line {
+      height: 12px;
+      border-radius: 6px;
+      background: #DCDAEB;
+      margin-top: 14px;
+    }
+    .pdf-badge {
+      position: absolute;
+      left: 50%;
+      top: 56%;
+      width: 320px;
+      height: 108px;
+      margin-left: -160px;
+      margin-top: -54px;
+      border-radius: 20px;
+      background: #4B3FD1;
+      border: 3px solid #FFD84D;
+      border-bottom: 8px solid #32289A;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #FBFBFE;
+      font-size: 34px;
+      font-weight: 800;
+      letter-spacing: 0.03em;
+      box-shadow: 0 24px 60px rgba(75, 63, 209, 0.55);
+    }
+    .headline {
+      position: absolute;
+      inset-x: 160px;
+      left: 160px;
+      right: 160px;
+      top: 34%;
+      text-align: center;
+      color: #F2F1FA;
+      font-size: 92px;
+      font-weight: 800;
+      line-height: 1.1;
+    }
+    .hl-mark {
+      background: #FFD84D;
+      color: #1D1A39;
+      padding: 4px 20px;
+      border-radius: 14px;
+      display: inline-block;
+    }
+  </style>
+
+  <div id="root" data-composition-id="scene-1-hook" data-width="1920" data-height="1080">
+    <div class="grid-bg"></div>
+    <div id="s1-glow" class="glow"></div>
+
+    <div id="s1-stack" class="clip" data-start="0" data-duration="4.5" style="position:absolute;inset:0;">
+      <div id="s1-c1" class="slide-card" style="left:280px;top:160px;">
+        <div style="font-weight:800;font-size:18px;">Slide 114 — Kernel Scheduling</div>
+        <div class="slide-line" style="width:85%"></div>
+        <div class="slide-line" style="width:70%"></div>
+        <div class="slide-line" style="width:60%"></div>
+      </div>
+      <div id="s1-c2" class="slide-card" style="left:1240px;top:180px;">
+        <div style="font-weight:800;font-size:18px;">Slide 342 — Virtual Memory</div>
+        <div class="slide-line" style="width:90%"></div>
+        <div class="slide-line" style="width:65%"></div>
+        <div class="slide-line" style="width:75%"></div>
+      </div>
+      <div id="s1-c3" class="slide-card" style="left:340px;top:660px;">
+        <div style="font-weight:800;font-size:18px;">Slide 518 — Cryptography</div>
+        <div class="slide-line" style="width:80%"></div>
+        <div class="slide-line" style="width:55%"></div>
+      </div>
+      <div id="s1-c4" class="slide-card" style="left:1180px;top:640px;">
+        <div style="font-weight:800;font-size:18px;">Slide 704 — Network Security</div>
+        <div class="slide-line" style="width:85%"></div>
+        <div class="slide-line" style="width:60%"></div>
+      </div>
+    </div>
+
+    <h1 id="s1-t1" class="headline clip" data-start="0.1" data-duration="2.0">
+      700+ Lecture Slides?
+    </h1>
+
+    <h1 id="s1-t2" class="headline clip" data-start="2.0" data-duration="2.5">
+      Stop Reading. <span class="hl-mark">Start Playing.</span>
+    </h1>
+
+    <div id="s1-badge" class="pdf-badge clip" data-start="2.2" data-duration="2.3">
+      .PDF / .PPTX
+    </div>
+  </div>
+
+  <script>
+    window.__timelines = window.__timelines || {};
+    const tl = gsap.timeline({ paused: true });
+
+    tl.fromTo('#s1-c1', { x: -120, y: -60, rotationY: -25, rotationZ: -12, opacity: 0 }, { x: 0, y: 0, rotationY: -12, rotationZ: -6, opacity: 0.9, duration: 0.6, ease: 'back.out(1.6)' }, 0.05);
+    tl.fromTo('#s1-c2', { x: 120, y: -60, rotationY: 25, rotationZ: 12, opacity: 0 }, { x: 0, y: 0, rotationY: 12, rotationZ: 6, opacity: 0.9, duration: 0.6, ease: 'back.out(1.6)' }, 0.12);
+    tl.fromTo('#s1-c3', { x: -120, y: 60, rotationX: 20, rotationZ: 8, opacity: 0 }, { x: 0, y: 0, rotationX: 8, rotationZ: 4, opacity: 0.9, duration: 0.6, ease: 'back.out(1.6)' }, 0.18);
+    tl.fromTo('#s1-c4', { x: 120, y: 60, rotationX: 20, rotationZ: -8, opacity: 0 }, { x: 0, y: 0, rotationX: 8, rotationZ: -4, opacity: 0.9, duration: 0.6, ease: 'back.out(1.6)' }, 0.24);
+
+    tl.fromTo('#s1-t1', { scale: 0.8, opacity: 0, y: 40 }, { scale: 1, opacity: 1, y: 0, duration: 0.45, ease: 'back.out(1.8)' }, 0.15);
+    tl.to('#s1-t1', { scale: 1.08, opacity: 0, y: -30, duration: 0.3, ease: 'power3.in' }, 1.75);
+
+    // Compress stack into badge
+    tl.to(['#s1-c1', '#s1-c2', '#s1-c3', '#s1-c4'], {
+      left: 770,
+      top: 460,
+      scale: 0.2,
+      opacity: 0,
+      duration: 0.55,
+      ease: 'power4.in',
+      stagger: 0.03,
+    }, 1.85);
+
+    tl.fromTo('#s1-t2', { scale: 0.85, opacity: 0, y: 36 }, { scale: 1, opacity: 1, y: 0, duration: 0.5, ease: 'back.out(1.6)' }, 2.1);
+    tl.fromTo('#s1-badge', { scale: 0.3, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.55, ease: 'elastic.out(1, 0.6)' }, 2.35);
+
+    window.__timelines['scene-1-hook'] = tl;
+  </script>
+</template>

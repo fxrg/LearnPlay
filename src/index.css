@@ -1,0 +1,139 @@
+@import '@fontsource/nunito/500.css';
+@import '@fontsource/nunito/700.css';
+@import '@fontsource/nunito/800.css';
+@import '@fontsource/ibm-plex-sans-arabic/500.css';
+@import '@fontsource/ibm-plex-sans-arabic/700.css';
+@import '@fontsource/jetbrains-mono/500.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --bg: 251 251 254;
+    --surface: 240 239 248;
+    --border: 220 218 235;
+    --text: 29 26 57;
+    --muted: 94 90 122;
+
+    --state-correct-bg: #DDF3EC;
+    --state-correct-text: #095646;
+    --state-wrong-bg: #FBE3E4;
+    --state-wrong-text: #8F2227;
+    --state-selected-bg: #E8E6FB;
+    --state-selected-text: #32289A;
+
+    --page-edge-x: 4px;
+    --font-ui: 'Nunito', 'IBM Plex Sans Arabic', sans-serif;
+    --font-code: 'JetBrains Mono', monospace;
+  }
+
+  .dark {
+    --bg: 20 18 42;
+    --surface: 32 29 61;
+    --border: 58 54 99;
+    --text: 242 241 250;
+    --muted: 180 176 208;
+
+    --state-correct-bg: #12332D;
+    --state-correct-text: #6FD9BD;
+    --state-wrong-bg: #3D1B27;
+    --state-wrong-text: #FF9A9E;
+    --state-selected-bg: #2A2666;
+    --state-selected-text: #C9C4FF;
+  }
+
+  [dir='rtl'] {
+    --page-edge-x: -4px;
+  }
+
+  html {
+    font-family: var(--font-ui);
+    background-color: rgb(var(--bg));
+    color: rgb(var(--text));
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  /* Never add letter-spacing on Arabic — it breaks letter joining (DESIGN.md §3) */
+  [dir='rtl'],
+  [lang='ar'] {
+    letter-spacing: 0 !important;
+  }
+}
+
+@layer components {
+  /* Stacked-page card edge offset down and toward inline-end (DESIGN.md §1.2) */
+  .page-card {
+    background-color: rgb(var(--bg));
+    border: 2px solid rgb(var(--border));
+    box-shadow: var(--page-edge-x) 4px 0 rgb(var(--border));
+  }
+
+  .page-card-boss {
+    background-color: #1D1A39;
+    border: 2px solid #4B3FD1;
+    box-shadow: var(--page-edge-x) 6px 0 #4B3FD1;
+  }
+
+  /* Signature highlighter stripe (DESIGN.md §1.4: key terms, current lesson, combo) */
+  .highlighter-mark {
+    background: linear-gradient(
+      180deg,
+      transparent 42%,
+      #FFD84D 42%,
+      #FFD84D 92%,
+      transparent 92%
+    );
+    color: inherit;
+    padding-inline: 0.25rem;
+    border-radius: 0.25rem;
+  }
+
+  .dark .highlighter-mark {
+    background: linear-gradient(
+      180deg,
+      transparent 42%,
+      rgba(255, 216, 77, 0.35) 42%,
+      rgba(255, 216, 77, 0.35) 92%,
+      transparent 92%
+    );
+  }
+
+  .option-correct {
+    background-color: var(--state-correct-bg);
+    color: var(--state-correct-text);
+    border-color: #0E7C66;
+  }
+
+  .option-wrong {
+    background-color: var(--state-wrong-bg);
+    color: var(--state-wrong-text);
+    border-color: #C4363B;
+  }
+
+  .option-selected {
+    background-color: var(--state-selected-bg);
+    color: var(--state-selected-text);
+    border-color: #4B3FD1;
+  }
+}
+
+@keyframes heart-pulse {
+  0%, 100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.16);
+  }
+}
+
+.animate-heart-low {
+  animation: heart-pulse 1.2s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-heart-low {
+    animation: none;
+  }
+}
