@@ -12,9 +12,9 @@
   <p>
     <a href="https://fxrg.github.io/LearnPlay/"><strong>▶ Try the live demo</strong></a>
     &nbsp;·&nbsp;
-    <a href="./assets/promo-learnplay-en.mp4"><strong>🎬 Watch the promo (EN)</strong></a>
+    <a href="./promo-learnplay-en.mp4"><strong>🎬 Watch the promo (EN)</strong></a>
     &nbsp;·&nbsp;
-    <a href="./assets/promo-learnplay-ar.mp4"><strong>🎬 شاهد الإعلان (AR)</strong></a>
+    <a href="./promo-learnplay-ar.mp4"><strong>🎬 شاهد الإعلان (AR)</strong></a>
   </p>
   <p>
     <strong>Arabic · English (RTL/LTR)</strong>
@@ -32,6 +32,7 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-6-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![PWA](https://img.shields.io/badge/PWA-Offline--first-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](./LICENSE)
 
 </div>
 
@@ -69,8 +70,8 @@ Most "AI quiz generators" want you to upload your lectures to their server, crea
 
 ## 🎬 Promo videos
 
-- 🇬🇧 [Watch the English promo](./assets/promo-learnplay-en.mp4)
-- 🇸🇦 [شاهد الإعلان بالعربي](./assets/promo-learnplay-ar.mp4)
+- 🇬🇧 [Watch the English promo](./promo-learnplay-en.mp4)
+- 🇸🇦 [شاهد الإعلان بالعربي](./promo-learnplay-ar.mp4)
 
 ---
 
@@ -78,7 +79,7 @@ Most "AI quiz generators" want you to upload your lectures to their server, crea
 
 LearnPlay تطبيق مذاكرة يحوّل ملفات المحاضرات (PDF وPowerPoint) إلى دروس قصيرة وتفاعلية بأسلوب الألعاب. استخراج النصوص وتوليد الأسئلة يتمان **داخل متصفحك بالكامل** — دون رفع ملفاتك لأي خادم، ودون ذكاء اصطناعي، ودون حساب إجباري.
 
-**جرّبه الآن:** [fxrg.github.io/LearnPlay](https://fxrg.github.io/LearnPlay/) · [شاهد الإعلان](./assets/promo-learnplay-ar.mp4)
+**جرّبه الآن:** [fxrg.github.io/LearnPlay](https://fxrg.github.io/LearnPlay/) · [شاهد الإعلان](./promo-learnplay-ar.mp4)
 
 ### المميزات
 
@@ -196,7 +197,6 @@ Rules allow each authenticated user to access only their own user document and r
 ## Project structure
 
 ```text
-assets/         # Promo videos and media used by this README
 promo-video/    # Source project that renders the promo videos
 src/
   app/          # App shell, error boundary, PWA update prompt
@@ -220,6 +220,10 @@ React 18 · TypeScript · Vite · Tailwind CSS · Zustand · IndexedDB (`idb`) �
 ## Contributing
 
 Bug reports, feature ideas, and pull requests are welcome — see [CONTRIBUTING.md](./CONTRIBUTING.md).
+
+## License
+
+[MIT](./LICENSE) — free to use, modify, and share.
 
 ---
 
