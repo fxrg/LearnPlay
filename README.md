@@ -1,44 +1,97 @@
 <div align="center">
   <img src="./public/icon.svg" alt="LearnPlay logo" width="96" />
   <h1>LearnPlay</h1>
-  <p><strong>Turn university lecture slides into short, playable lessons.</strong></p>
-  <p dir="rtl">حوّل شرائح محاضراتك إلى دروس قصيرة وتفاعلية.</p>
+  <p><strong>Turn boring lecture slides into a Duolingo-style study game.</strong></p>
+  <p dir="rtl"><strong>حوّل شرائح محاضراتك المملة إلى لعبة مذاكرة تفاعلية.</strong></p>
   <p>
-    <strong>Arabic · English</strong>
+    Drop in a <strong>PDF</strong> or <strong>PowerPoint</strong> lecture and get short, playable lessons —
+    flashcards, quizzes, streaks, hearts, and spaced review.
+    <br />
+    <strong>100% in your browser. No uploads. No AI service. No account needed. Works offline.</strong>
+  </p>
+  <p>
+    <a href="https://fxrg.github.io/LearnPlay/"><strong>▶ Try the live demo</strong></a>
+    &nbsp;·&nbsp;
+    <a href="./assets/promo-learnplay-en.mp4"><strong>🎬 Watch the promo (EN)</strong></a>
+    &nbsp;·&nbsp;
+    <a href="./assets/promo-learnplay-ar.mp4"><strong>🎬 شاهد الإعلان (AR)</strong></a>
+  </p>
+  <p>
+    <strong>Arabic · English (RTL/LTR)</strong>
     &nbsp;|&nbsp;
     <strong>Offline-first · Installable PWA</strong>
   </p>
 </div>
 
+<div align="center">
+
 [![GitHub stars](https://img.shields.io/github/stars/fxrg/LearnPlay?style=for-the-badge&logo=github)](https://github.com/fxrg/LearnPlay/stargazers)
 [![GitHub forks](https://img.shields.io/github/forks/fxrg/LearnPlay?style=for-the-badge&logo=github)](https://github.com/fxrg/LearnPlay/network/members)
-[![GitHub issues](https://img.shields.io/github/issues/fxrg/LearnPlay?style=for-the-badge&logo=github)](https://github.com/fxrg/LearnPlay/issues)
 [![Last commit](https://img.shields.io/github/last-commit/fxrg/LearnPlay?style=for-the-badge&logo=git)](https://github.com/fxrg/LearnPlay/commits)
 ![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-6-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![PWA](https://img.shields.io/badge/PWA-Offline--first-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white)
 
-LearnPlay (working title: SlideQuest) is a bilingual study app that turns text-based PDF and PowerPoint lectures into a personal learning path. Parsing and question generation happen locally in your browser using deterministic rules—no AI service or processing server is involved.
+</div>
 
-[العربية](#العربية) · [English](#english)
+[العربية](#العربية) · [English](#english) · [Live demo](https://fxrg.github.io/LearnPlay/) · [Contributing](./CONTRIBUTING.md)
+
+## Why LearnPlay?
+
+Most "AI quiz generators" want you to upload your lectures to their server, create an account, and pay for credits. LearnPlay does the opposite:
+
+|  | LearnPlay | Typical AI quiz tools |
+| --- | --- | --- |
+| Your lecture files | **Never leave your device** — parsed locally in the browser | Uploaded to a third-party server |
+| Cost | **Free**, no credits, no subscription | Freemium / paywalled |
+| Account | **Not required** — guest mode, optional Google sync | Usually required |
+| Internet | **Works fully offline** as an installable PWA | Online only |
+| Question generation | **Deterministic rules** — instant, predictable, no hallucinations | AI-generated, variable quality |
+| Languages | **Arabic + English**, full RTL/LTR | English-first, Arabic as an afterthought |
+
+## How it works
+
+1. **Upload** a text-based PDF or PPTX lecture (up to 50 MB / 300 pages).
+2. **Preview** the lessons and questions generated from your slides — edit the course structure before saving.
+3. **Play** through short lessons on a course map, earn XP, keep your streak, and let spaced review bring back what you're about to forget.
+
+## Features
+
+- 📄 **PDF & PPTX import** — parsing and question generation happen entirely client-side (PDF.js + JSZip)
+- 🎮 **6 question types** — flashcards, multiple choice, fill-in-the-blank, true/false, matching, and ordering
+- 🗺️ **Course map** — modules, lesson nodes, boss/exam arena, XP, gems, hearts, combos, and streaks
+- 🧠 **Spaced review** — Leitner-style scheduling resurfaces questions before you forget them
+- 🌍 **Bilingual** — Arabic and English with proper RTL/LTR layouts
+- 📴 **Offline-first PWA** — install it, study anywhere, get prompted before updates apply
+- 🔒 **Private by design** — slides and questions stay in local IndexedDB; optional Firebase sync covers progress only
+- 🔗 **Shareable courses** — send a course to a classmate as a compressed link, no server involved
+
+## 🎬 Promo videos
+
+- 🇬🇧 [Watch the English promo](./assets/promo-learnplay-en.mp4)
+- 🇸🇦 [شاهد الإعلان بالعربي](./assets/promo-learnplay-ar.mp4)
+
+---
 
 ## العربية
 
-LearnPlay تطبيق مذاكرة يحوّل ملفات المحاضرات إلى دروس قصيرة وتفاعلية. استخراج النصوص وتوليد الأسئلة يتمان داخل المتصفح دون إرسال الملفات إلى خادم معالجة أو استخدام الذكاء الاصطناعي.
+LearnPlay تطبيق مذاكرة يحوّل ملفات المحاضرات (PDF وPowerPoint) إلى دروس قصيرة وتفاعلية بأسلوب الألعاب. استخراج النصوص وتوليد الأسئلة يتمان **داخل متصفحك بالكامل** — دون رفع ملفاتك لأي خادم، ودون ذكاء اصطناعي، ودون حساب إجباري.
+
+**جرّبه الآن:** [fxrg.github.io/LearnPlay](https://fxrg.github.io/LearnPlay/) · [شاهد الإعلان](./assets/promo-learnplay-ar.mp4)
 
 ### المميزات
 
-- رفع ملفات PDF وPPTX، معاينة الأسئلة الناتجة، ثم حفظها ضمن مواد ووحدات.
+- رفع ملفات PDF وPPTX، معاينة الأسئلة الناتجة، ثم حفظها ضمن مواد ووحدات على خريطة دروس.
 - ستة أنواع من التمارين: بطاقات تعليمية، اختيار من متعدد، أكمل الفراغ، صح أو خطأ، توصيل، وترتيب.
-- تقدم الدروس ومراجعة متباعدة للأسئلة.
+- نقاط خبرة وسلاسل أيام وقلوب ومراجعة متباعدة بأسلوب Leitner.
 - واجهة عربية وإنجليزية تدعم RTL وLTR.
 - وضع ضيف والعمل دون اتصال؛ تسجيل Google ومزامنة Firebase اختياريان.
 - تطبيق PWA قابل للتثبيت، ويطلب موافقتك قبل تطبيق التحديث.
 
 ### الخصوصية والبيانات
 
-- ملفات PDF وPPTX الأصلية تُعالج في المتصفح ولا تُرفع.
+- ملفات PDF وPPTX الأصلية تُعالج في المتصفح ولا تُرفع أبداً.
 - المواد والنصوص المستخرجة والأسئلة تُحفظ محليًا في IndexedDB.
 - Firebase Authentication للحسابات؛ وFirestore للتقدم والإعدادات وحالة المراجعة فقط.
 - المزامنة عند تسجيل الدخول وإنهاء الدرس، وليس بعد كل إجابة.
@@ -50,44 +103,17 @@ LearnPlay تطبيق مذاكرة يحوّل ملفات المحاضرات إل�
 
 ```bash
 npm install
-```
-
-أنشئ `.env.local` من ملف النموذج:
-
-```powershell
-Copy-Item .env.example .env.local
-```
-
-ثم شغّل:
-
-```bash
+cp .env.example .env.local   # Windows PowerShell: Copy-Item .env.example .env.local
 npm run dev
 ```
 
-يمكن ترك إعدادات Firebase فارغة لاستخدام التطبيق كضيف.
+يمكن ترك إعدادات Firebase فارغة لاستخدام التطبيق كضيف. إعداد Firebase الاختياري موضّح في [القسم الإنجليزي](#configure-firebase-optional).
 
-### إعداد Firebase (اختياري)
-
-1. أنشئ مشروع Firebase وسجّل تطبيق Web.
-2. فعّل Google من Authentication، وأضف نطاق التطبيق إلى Authorized domains.
-3. أنشئ قاعدة Cloud Firestore.
-4. انسخ إعدادات تطبيق Web إلى `.env.local`.
-5. انشر القواعد الموجودة في [`firestore.rules`](./firestore.rules) من تبويب **Rules** في Firestore.
-
-يدعم التطبيق ملفات `.pdf` و`.pptx` بحد أقصى 50 MB. الحد الأقصى لملف PDF هو 300 صفحة. لا يدعم ملفات `.ppt` القديمة أو ملفات PDF المصورة التي لا تحتوي على نص قابل للاستخراج.
+يدعم التطبيق ملفات `.pdf` و`.pptx` بحد أقصى 50 MB، وPDF بحد أقصى 300 صفحة. لا يدعم ملفات `.ppt` القديمة أو ملفات PDF المصورة التي لا تحتوي على نص قابل للاستخراج.
 
 ---
 
 ## English
-
-## What you can do
-
-- Import **PDF** and **PPTX** lecture files and preview generated questions before saving.
-- Study with flashcards, multiple choice, fill-in-the-blank, true/false, matching, and ordering questions.
-- Build courses from multiple modules, track lesson progress, and revisit questions using spaced review.
-- Use the app in Arabic or English, with RTL and LTR layouts.
-- Keep studying offline as a guest. Google sign-in and cloud sync are optional.
-- Install the app as a PWA and receive an update prompt before a new version is applied.
 
 ## Privacy and data
 
@@ -113,15 +139,7 @@ Firestore stores progress and review identifiers/state—not slide text, questio
 
 ```bash
 npm install
-```
-
-```powershell
-Copy-Item .env.example .env.local
-```
-
-Start the app:
-
-```bash
+cp .env.example .env.local   # Windows PowerShell: Copy-Item .env.example .env.local
 npm run dev
 ```
 
@@ -178,6 +196,8 @@ Rules allow each authenticated user to access only their own user document and r
 ## Project structure
 
 ```text
+assets/         # Promo videos and media used by this README
+promo-video/    # Source project that renders the promo videos
 src/
   app/          # App shell, error boundary, PWA update prompt
   components/   # HUD, course map, question views, and shared UI
@@ -197,6 +217,16 @@ tests/          # Unit tests and parser fixtures
 
 React 18 · TypeScript · Vite · Tailwind CSS · Zustand · IndexedDB (`idb`) · Firebase Authentication · Cloud Firestore · PDF.js · JSZip · i18next · Vitest · Vite PWA
 
+## Contributing
+
+Bug reports, feature ideas, and pull requests are welcome — see [CONTRIBUTING.md](./CONTRIBUTING.md).
+
 ---
 
-<p align="center">Made for focused study—one slide, one lesson, one step at a time.</p>
+<div align="center">
+
+**Made for focused study — one slide, one lesson, one step at a time.**
+
+⭐ If LearnPlay helps you study, consider starring the repo — it helps other students find it.
+
+</div>
