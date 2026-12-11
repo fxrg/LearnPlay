@@ -1,4 +1,5 @@
 import type { Slide, SlideBullet } from '@/types/curriculum';
+import pdfWorkerUrl from 'pdfjs-dist/build/pdf.worker.min.mjs?url';
 import { PARSE_LIMITS, SlideParseError } from './errors';
 import { detectLanguage, isBarePageNumber, normalizeLine, stripLeadingBullet } from './normalize';
 import { filterSlideBullets } from './slideFilter';
@@ -201,10 +202,7 @@ export async function parsePdfBuffer(
   // Dynamic import so pure unit tests don't require DOM/Worker setup
   const pdfjs = await import('pdfjs-dist');
   if (!pdfjs.GlobalWorkerOptions.workerSrc) {
-    pdfjs.GlobalWorkerOptions.workerSrc = new URL(
-      'pdfjs-dist/build/pdf.worker.min.mjs',
-      import.meta.url,
-    ).toString();
+    pdfjs.GlobalWorkerOptions.workerSrc = pdfWorkerUrl;
   }
 
   let doc;
