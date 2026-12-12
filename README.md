@@ -32,6 +32,7 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-6-646CFF?style=for-the-badge&logo=vite&logoColor=white)
 ![PWA](https://img.shields.io/badge/PWA-Offline--first-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](./LICENSE)
 
 </div>
 
@@ -220,6 +221,10 @@ React 18 · TypeScript · Vite · Tailwind CSS · Zustand · IndexedDB (`idb`) �
 ## Contributing
 
 Bug reports, feature ideas, and pull requests are welcome — see [CONTRIBUTING.md](./CONTRIBUTING.md).
+
+## License
+
+[MIT](./LICENSE) — free to use, modify, and share.
 
 ---
 
